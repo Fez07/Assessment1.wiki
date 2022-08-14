@@ -1,1 +1,1 @@
-Welcome to the myprofile wiki!
+https://github.com/Fez07/Assessment1/blob/main/profilepic.png
